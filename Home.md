@@ -11,7 +11,7 @@
 
 ## 运行新版
 
-> 替代`cross-request`插件  
+> 替代`cross-request`插件，不需要安装插件拉  
 
 ![image](https://github.com/gozeon/yapii/assets/17582116/82b340bd-f8aa-41cb-bd03-4c32a86a710b)
 
