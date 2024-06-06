@@ -1,4 +1,4 @@
-# 功能
+# 新增的功能
 
 ## 添加用户
 ![image](https://github.com/gozeon/yapii/assets/17582116/724bee80-981c-48da-ad1b-f5000fc1bbcd)
