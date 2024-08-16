@@ -1,4 +1,8 @@
 # 新增的功能
+- [添加用户](#添加用户)
+- [分享](#分享)
+- [env展示](#环境展示)
+- [cross-request兼容方案](#运行新版)
 
 ## 添加用户
 ![image](https://github.com/gozeon/yapii/assets/17582116/724bee80-981c-48da-ad1b-f5000fc1bbcd)
