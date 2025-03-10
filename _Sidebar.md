@@ -1,0 +1,4 @@
+- [新增的功能](https://github.com/gozeon/yapii/wiki)
+- FAQ
+  - [npm install ‐‐production 报错](https://github.com/gozeon/yapii/wiki/npm-install-%E2%80%90%E2%80%90production-%E6%8A%A5%E9%94%99)
+  - [编译报错](https://github.com/gozeon/yapii/wiki/%E7%BC%96%E8%AF%91%E6%8A%A5%E9%94%99)
