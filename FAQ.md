@@ -1,3 +1,8 @@
+## npm install --production 报错
+
+- 参考 https://github.com/gozeon/yapii/issues/12
+
+
 ## 编译报错  
 
 运行 `npm run build-client`时，产生以下报错，可忽略，不影响ui的编译
@@ -8,6 +13,3 @@
 
 - https://github.com/gozeon/yapii/issues/8
 
-## npm install --production 报错
-
-- 参考 https://github.com/gozeon/yapii/issues/12
