@@ -7,3 +7,7 @@
 ### 相关issue
 
 - https://github.com/gozeon/yapii/issues/8
+
+## npm install --production 报错
+
+- 参考 https://github.com/gozeon/yapii/issues/12
