@@ -1,1 +1,1 @@
-参考 https://github.com/gozeon/yapii/issues/12
+- https://github.com/gozeon/yapii/issues/12
