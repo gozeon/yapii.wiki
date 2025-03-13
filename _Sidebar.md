@@ -9,3 +9,4 @@
 
 - [npm install ‐‐production 报错](npm-install-‐‐production-报错)
 - [编译报错](编译报错)
+- [制作docker镜像](制作docker镜像)
