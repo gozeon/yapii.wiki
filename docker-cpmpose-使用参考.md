@@ -1,0 +1,1 @@
+https://github.com/gozeon/yapii/issues/19
